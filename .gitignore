@@ -1,0 +1,10 @@
+py310env/
+mp_env/
+mpenv/
+.vscode/
+__pycache__/
+*.pyc
+*.pyd
+*.dll
+.DS_Store
+Thumbs.db
